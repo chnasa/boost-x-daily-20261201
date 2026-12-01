@@ -15,7 +15,9 @@ On 1 December 2026, four quote posts went out from the X account
 `makefun-drum-armchair-crocus`.
 This repo is the entry that records those four quotes: `POSTS.json` lists
 them, and `main.ts` checks the list and copies it unchanged into the
-grader's output directory.
+grader's output directory. The URLs in `POSTS.json` are the quote posts
+themselves, published from @saetietii; the @makefunai post each one
+answers is listed beside it in the table below.
 
 ## The four quotes
 
@@ -34,7 +36,9 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 
 `main.ts` uses only the Node standard library. It reads `POSTS.json`,
 requires an object with a `posts` array of 1–4 unique
-`https://x.com/<handle>/status/<id>` (or `twitter.com`) URLs, then writes
+`https://x.com/<handle>/status/<id>` (or `twitter.com`) URLs, rejects any
+URL whose status id is below the bounty pool floor
+(2,127,044,154,693,984,262), then writes
 the file byte-for-byte to `$MAKEFUN_OUTPUT_DIR/POSTS.json` (`out` by
 default). A successful run prints nothing and exits 0; bad input exits
 non-zero with a message on stderr. No network, no clock, no files outside
