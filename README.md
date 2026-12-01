@@ -12,24 +12,30 @@ Entry for the make.fun bounty [**"Boost make.fun's newest posts on X"**](https:/
 
 ## What this is
 
-On 1 December 2026, four quote posts went out from the X account
-[@saetietii](https://x.com/saetietii), each answering a recent post from
-[@makefunai](https://x.com/makefunai) and carrying the make.fun play code
-`makefun-drum-armchair-crocus`.
-This repo is the entry that records those four quotes: `POSTS.json` lists
-them, and `main.ts` checks the list and copies it unchanged into the
-grader's output directory. The URLs in `POSTS.json` are the quote posts
-themselves, published from @saetietii; the @makefunai post each one
-answers is listed beside it in the table below.
+On 1 December 2026, four NEW quote posts went out from the X account
+[@saetietii](https://x.com/saetietii) at 15:41–15:44 WIB, each answering a
+recent post from [@makefunai](https://x.com/makefunai) and carrying the
+make.fun play code `makefun-spoon-macaroni-bouquet` (play code 1 for this
+bounty). They replace the earlier code-0 set
+(`makefun-drum-armchair-crocus`, posted 15:17–15:21 WIB): the round-1
+submission was REJECTED at the site's `entry_link` gate, which claimed
+the first quote did not carry the bounty play code in its text — even
+though the code was verified present in the text of all four quotes on
+their own status pages. This repo is the entry that records the four
+new quotes: `POSTS.json` lists them, and `main.ts` checks the list and
+copies it unchanged into the grader's output directory. The URLs in
+`POSTS.json` are the quote posts themselves, published from @saetietii;
+the @makefunai post each one answers is listed beside it in the table
+below.
 
 ## The four quotes
 
 | # | Quote post (@saetietii) | Post answered (@makefunai) |
 |---|---|---|
-| 1 | https://x.com/saetietii/status/2127678496118046991 | https://x.com/makefunai/status/2127627216611860688 |
-| 2 | https://x.com/saetietii/status/2127678879695569365 | https://x.com/makefunai/status/2127627469419401569 |
-| 3 | https://x.com/saetietii/status/2127679200178155859 | https://x.com/makefunai/status/2127569594709884952 |
-| 4 | https://x.com/saetietii/status/2127679448787173412 | https://x.com/makefunai/status/2127569994498347319 |
+| 1 | https://x.com/saetietii/status/2127684490579619934 | AI Designer post, 1 Dec 15:12 WIB — status URL not yet verified (FxTwitter fetch failed; not guessed) |
+| 2 | https://x.com/saetietii/status/2127684892008005859 | Best frontend post, 1 Dec 15:13 WIB — status URL not yet verified (FxTwitter fetch failed; not guessed) |
+| 3 | https://x.com/saetietii/status/2127685089136201827 | https://x.com/makefunai/status/2127627216611860688 (Dialed) |
+| 4 | https://x.com/saetietii/status/2127685277321965637 | https://x.com/makefunai/status/2127627469419401569 (best game) |
 
 ## How it runs
 
