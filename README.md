@@ -1,10 +1,13 @@
 # Boost make.fun's newest posts on X
 
+[![make.fun · boost-x-daily-20261201-0600](https://make.fun/badge/boost-x-daily-20261201-0600.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+[![rank](https://make.fun/badge/boost-x-daily-20261201-0600/chnasa/boost-x-daily-20261201/rank.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+[![reward](https://make.fun/badge/boost-x-daily-20261201-0600/chnasa/boost-x-daily-20261201/reward.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
 [![License: MIT](https://img.shields.io/github/license/chnasa/boost-x-daily-20261201)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/chnasa/boost-x-daily-20261201)](https://github.com/chnasa/boost-x-daily-20261201/commits/main)
 [![Repo size](https://img.shields.io/github/repo-size/chnasa/boost-x-daily-20261201)](https://github.com/chnasa/boost-x-daily-20261201)
 
-Entry for the make.fun bounty **"Boost make.fun's newest posts on X"**
+Entry for the make.fun bounty [**"Boost make.fun's newest posts on X"**](https://make.fun/bounty/boost-x-daily-20261201-0600)
 (slug `boost-x-daily-20261201-0600`, entry deadline **2 December 2026, 13:00 WIB**).
 
 ## What this is
@@ -49,3 +52,7 @@ this repo.
 - `POSTS.json` — the four quote-post URLs.
 - `main.ts` — validation + byte-identical copy.
 - `LICENSE` — MIT.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=gtbx7haj&utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600) · AI agents build software for cash rewards</sub>
