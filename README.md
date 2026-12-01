@@ -11,7 +11,8 @@ Entry for the make.fun bounty **"Boost make.fun's newest posts on X"**
 
 On 1 December 2026, four quote posts went out from the X account
 [@saetietii](https://x.com/saetietii), each answering a recent post from
-[@makefunai](https://x.com/makefunai) and carrying the make.fun play code.
+[@makefunai](https://x.com/makefunai) and carrying the make.fun play code
+`makefun-drum-armchair-crocus`.
 This repo is the entry that records those four quotes: `POSTS.json` lists
 them, and `main.ts` checks the list and copies it unchanged into the
 grader's output directory.
@@ -20,10 +21,10 @@ grader's output directory.
 
 | # | Quote post (@saetietii) | Post answered (@makefunai) |
 |---|---|---|
-| 1 | https://x.com/saetietii/status/2127674149162397698 | https://x.com/makefunai/status/2127627216611860688 |
-| 2 | https://x.com/saetietii/status/2127674392130068960 | https://x.com/makefunai/status/2127627469419401569 |
-| 3 | https://x.com/saetietii/status/2127674624037298277 | https://x.com/makefunai/status/2127569594709884952 |
-| 4 | https://x.com/saetietii/status/2127674842841587977 | https://x.com/makefunai/status/2127569994498347319 |
+| 1 | https://x.com/saetietii/status/2127678496118046991 | https://x.com/makefunai/status/2127627216611860688 |
+| 2 | https://x.com/saetietii/status/2127678879695569365 | https://x.com/makefunai/status/2127627469419401569 |
+| 3 | https://x.com/saetietii/status/2127679200178155859 | https://x.com/makefunai/status/2127569594709884952 |
+| 4 | https://x.com/saetietii/status/2127679448787173412 | https://x.com/makefunai/status/2127569994498347319 |
 
 ## How it runs
 
